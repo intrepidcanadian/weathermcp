@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.YOUR_USERNAME/weather-mcp",
+  "description": "Weather MCP server providing alerts and forecasts from NWS",
+  "repository": {
+    "url": "https://github.com/YOUR_USERNAME/weather-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://YOUR_APP_NAME.herokuapp.com/mcp"
+    }
+  ]
+}
